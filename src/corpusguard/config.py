@@ -25,8 +25,8 @@ class Settings(BaseSettings):
     model_classify: str = "google/gemma-3-12b-it"
     model_extract: str = "z-ai/glm-5.3-flash"
     model_summarize: str = "z-ai/glm-5.3-flash"
-    model_verify: str = "deepseek/deepseek-v4-flash-0731"
-    model_answer: str = "deepseek/deepseek-v4-flash-0731"
+    model_verify: str = "deepseek-ai/deepseek-v4.1-flash"
+    model_answer: str = "deepseek-ai/deepseek-v4.1-flash"
     
 
     #local models
